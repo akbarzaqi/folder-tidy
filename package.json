@@ -1,0 +1,28 @@
+{
+  "name": "folder-tidy",
+  "version": "1.0.0",
+  "description": "Agent skill and safe Python helper scripts to clean up folders, find duplicates, clear caches, and organize files.",
+  "type": "module",
+  "bin": {
+    "folder-tidy": "./bin/install.mjs"
+  },
+  "files": [
+    "bin/",
+    "scripts/",
+    "SKILL.md",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "agent-skill",
+    "antigravity",
+    "claude-code",
+    "gemini",
+    "skills",
+    "folder-tidy",
+    "cleanup"
+  ],
+  "license": "MIT"
+}

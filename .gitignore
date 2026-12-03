@@ -4,3 +4,5 @@ __pycache__/
 Thumbs.db
 _duplicates_quarantine/
 _organize_manifest-*.json
+node_modules/
+*.tgz

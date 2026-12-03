@@ -72,13 +72,16 @@ Needs Pillow (`pip install pillow`). Lower threshold = stricter (0-64). Show the
 ### 4. Organize into type folders
 
 ```bash
-python3 <skill_dir>/scripts/organize.py <folder>                    # preview (top-level files only)
+python3 <skill_dir>/scripts/organize.py <folder>                                   # preview (top-level files only)
+python3 <skill_dir>/scripts/organize.py <folder> --folder-format kebab             # title (default) | kebab | snake | pascal
+python3 <skill_dir>/scripts/organize.py <folder> --rename-folders                  # also normalize existing subfolder names
+python3 <skill_dir>/scripts/organize.py <folder> --min-ext-group 2                 # group >= N loose files of same unknown format (0 disables)
 python3 <skill_dir>/scripts/organize.py <folder> --only Images,Documents
 python3 <skill_dir>/scripts/organize.py <folder> --apply
 python3 <skill_dir>/scripts/organize.py --restore <folder>/_organize_manifest-<ts>.json
 ```
 
-Unknown file types stay put. Name clashes become `name (1).ext`. To change category names or extensions, edit `CATEGORIES` in `organize.py`.
+Loose files with unknown extensions (e.g. `.sql`, `.json`, `.ipynb`) are grouped into a folder for that format when at least `--min-ext-group` files share the extension (default: `2`, skipped when `--only` is set). Use `--folder-format` (`title`, `kebab`, `snake`, `pascal`) to standardize destination folder names, and `--rename-folders` to normalize existing top-level subfolders (undoable via `--restore`). Name clashes become `name (1).ext`. To change category names or extensions, edit `CATEGORIES` in `organize.py`.
 
 ## Suggested order for a full cleanup
 

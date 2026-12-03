@@ -126,16 +126,19 @@ python3 scripts/similar_images.py <folder> [--threshold 5]
 
 Lower `--threshold` (`0`–`64`) means stricter matching. Report-only — never deletes or moves files.
 
-### 4. Organize Loose Files
+### 4. Organize Loose Files & Folder Naming
 
 ```bash
-python3 scripts/organize.py <folder>                       # preview top-level files
+python3 scripts/organize.py <folder>                           # preview top-level files
+python3 scripts/organize.py <folder> --folder-format kebab     # title (default) | kebab | snake | pascal
+python3 scripts/organize.py <folder> --rename-folders          # normalize existing subfolder names
+python3 scripts/organize.py <folder> --min-ext-group 2         # group >= N loose files of same unknown format (0 disables)
 python3 scripts/organize.py <folder> --only Images,Documents
 python3 scripts/organize.py <folder> --apply
 python3 scripts/organize.py --restore <folder>/_organize_manifest-<ts>.json
 ```
 
-> `--json` output is supported on `find_duplicates.py`, `clean_cache.py`, and `similar_images.py`. See [SKILL.md](./SKILL.md) for full agent instructions.
+Loose files with unknown extensions (e.g. `.sql`, `.json`, `.ipynb`) are automatically grouped into a folder for that format when at least `--min-ext-group` files share the extension (default: `2`). Use `--folder-format` (`title`, `kebab`, `snake`, `pascal`) and `--rename-folders` to standardize folder naming safely with full `--restore` support. See [SKILL.md](./SKILL.md) for full agent instructions.
 
 ---
 

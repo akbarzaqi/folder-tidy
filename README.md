@@ -9,29 +9,29 @@ Skill & helper scripts to clean up folders safely (preview-first, reversible whe
 
 See [SKILL.md](./SKILL.md) for usage and safety rules.
 
-## Install via npx
+## Install via npx (GitHub)
 
 Interactive installer (prompts for target agent directories):
 
 ```bash
-npx folder-tidy
+npx github:akbarzaqi/folder-tidy
 ```
 
 Non-interactive examples:
 
 ```bash
 # Install to specific target(s): gemini, claude, agents, local, all
-npx folder-tidy --target gemini,claude
+npx github:akbarzaqi/folder-tidy --target gemini,claude
 
 # Install to all global agent directories (~/.gemini/config/skills, ~/.claude/skills, ~/.agents/skills)
-npx folder-tidy --global
+npx github:akbarzaqi/folder-tidy --global
 
 # Install to current project (.claude/skills & .agents/skills)
-npx folder-tidy --local
+npx github:akbarzaqi/folder-tidy --local
 
 # Preview without modifying files
-npx folder-tidy --target all --dry-run
+npx github:akbarzaqi/folder-tidy --target all --dry-run
 
 # Uninstall
-npx folder-tidy --uninstall --target local
+npx github:akbarzaqi/folder-tidy --uninstall --target local
 ```

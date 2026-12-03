@@ -41,7 +41,7 @@ function printHelp() {
 ${SKILL_NAME} - Install the folder-tidy agent skill & scripts
 
 Usage:
-  npx ${SKILL_NAME} [options]
+  npx github:akbarzaqi/${SKILL_NAME} [options]
 
 Options:
   -t, --target <list>   Comma-separated targets: gemini, claude, agents, local, all
@@ -53,11 +53,11 @@ Options:
   -h, --help            Show this help message
 
 Examples:
-  npx ${SKILL_NAME}
-  npx ${SKILL_NAME} --target gemini,claude
-  npx ${SKILL_NAME} --global --force
-  npx ${SKILL_NAME} --local
-  npx ${SKILL_NAME} --uninstall --target local
+  npx github:akbarzaqi/${SKILL_NAME}
+  npx github:akbarzaqi/${SKILL_NAME} --target gemini,claude
+  npx github:akbarzaqi/${SKILL_NAME} --global --force
+  npx github:akbarzaqi/${SKILL_NAME} --local
+  npx github:akbarzaqi/${SKILL_NAME} --uninstall --target local
 `);
 }
 
